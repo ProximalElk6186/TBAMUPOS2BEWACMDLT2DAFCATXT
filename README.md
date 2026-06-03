@@ -11,6 +11,3 @@ Just launch it and type in the absolute (I think) path to the file you wish to p
 This project is proudly quadruple-licensed, LGPL / MIT / MPLv2 / WTFPL licensed. You can choose whichever license you'd like for your project.
 
 The COPYING file contains all of them nicely sitting together for convenience.
-
-###### In practice, everyone uses this under WTFPL.
-###### This is known.
